@@ -1,4 +1,15 @@
 {
-  "notes": "GitHub 更新渠道已启用。沿用旧渠道最后公开的版本号；正式安装包通过验收后另行发布。",
-  "version": "1.0.11"
+  "version": "1.0.14",
+  "notes": "双端首个正式版。Windows x64：更新前请备份项目，退出旧版并解压 ZIP。EXE 为自签名，Windows 默认不信任该发布者。云同步需在系统设置保存自己的 Supabase 地址和公开密钥。Android 安装包见 GitHub 发布页。",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.14/TrialLedgerApp-Windows-x64-1.0.14.zip",
+  "sha256": "B440E68E6F90491EB242C6B1062919B78334D1CE9A6B19A56EEDF6D62B6FEFFF",
+  "size": 47814913,
+  "android": {
+    "version": "1.0.14",
+    "versionCode": 8,
+    "packageName": "com.trialledger.field",
+    "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.14/TrialLedgerApp-Android-1.0.14.apk",
+    "sha256": "CB57305CC7A3D76DF4E7BD7139284AFE278F87743C5DFF3F9E83499B5399DA64",
+    "size": 53811
+  }
 }
