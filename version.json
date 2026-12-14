@@ -1,9 +1,9 @@
 {
-  "version": "1.0.14",
-  "notes": "双端首个正式版\nWindows x64：请先备份项目并退出旧版（含托盘），解压 ZIP 后运行。EXE 为自签名，Windows 默认不信任此发布者。\n若“保存更新包”在慢速网络下超时（5 分钟），可复制以下地址到浏览器下载 Windows ZIP 并核对发布页的 SHA-256。Android APK 也在此页面：\nhttps://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.14\n\n云同步：请在系统设置保存自己的 Supabase 地址和公开密钥。Android 正式版与试用版独立安装，请先核对旧版数据。",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.14/TrialLedgerApp-Windows-x64-1.0.14.zip",
-  "sha256": "B440E68E6F90491EB242C6B1062919B78334D1CE9A6B19A56EEDF6D62B6FEFFF",
-  "size": 47814913,
+  "version": "1.0.15",
+  "notes": "Windows 1.0.15：新增自定义 Excel 表单提醒、可视化范围绑定、同日多部位关联填写与分页、图文使用说明（F1）。修正日期校验、养护规则和 Excel 填表问题。\n升级前先备份，退出旧版和托盘后解压 ZIP。EXE 沿用自签名证书，Windows 默认不信任该发布者，请核对 SHA-256。Android 仍为 1.0.14。\n若应用内下载超时，请用浏览器打开：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.15",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.15/TrialLedgerApp-Windows-x64-1.0.15.zip",
+  "sha256": "90591F8ED2052B6AF03D851C40B6E28D0FB62164E06C6523ADCB898A68F0072F",
+  "size": 49163924,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,
