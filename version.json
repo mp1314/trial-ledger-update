@@ -1,9 +1,9 @@
 {
-  "version": "1.0.15",
-  "notes": "Windows 1.0.15：新增自定义 Excel 表单提醒、可视化范围绑定、同日多部位关联填写与分页、图文使用说明（F1）。修正日期校验、养护规则和 Excel 填表问题。\n升级前先备份，退出旧版和托盘后解压 ZIP。EXE 沿用自签名证书，Windows 默认不信任该发布者，请核对 SHA-256。Android 仍为 1.0.14。\n若应用内下载超时，请用浏览器打开：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.15",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.15/TrialLedgerApp-Windows-x64-1.0.15.zip",
-  "sha256": "90591F8ED2052B6AF03D851C40B6E28D0FB62164E06C6523ADCB898A68F0072F",
-  "size": 49163924,
+  "version": "1.0.16",
+  "notes": "Windows 1.0.16：现场试验按委托单模板、试件类型和检测单位自动显示录入字段；支持识别 Excel 明细表头、缺项补填及长部位双行显示。详见首页 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。Windows EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.16",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.16/TrialLedgerApp-Windows-x64-1.0.16.zip",
+  "sha256": "16728FFBF551F85A3EC1B8FE170D795EB45121E24BF4F450A457D47CBB297C80",
+  "size": 49343768,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,

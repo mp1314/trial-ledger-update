@@ -4,7 +4,7 @@
 
 | 设备 | 正式版下载 | 使用说明 |
 | --- | --- | --- |
-| Windows x64 | [1.0.15 ZIP](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.15/TrialLedgerApp-Windows-x64-1.0.15.zip) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.15) | 先备份台账并退出旧版（包括系统托盘），解压后双击 TrialLedgerApp.exe。首页或 F1 可查看图文说明。 |
+| Windows x64 | [1.0.16 ZIP](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.16/TrialLedgerApp-Windows-x64-1.0.16.zip) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.16) | 先备份台账并退出旧版（包括系统托盘），解压后双击 TrialLedgerApp.exe。首页或 F1 可查看图文说明。 |
 | Android 7.1 及以上 | [1.0.14 APK](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.14/TrialLedgerApp-Android-1.0.14.apk) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.14) | 手机下载安装。已安装此正式版的用户无需重复安装。 |
 
 **Windows：** 可通过「系统设置 → 检查更新」下载新版本。慢速网络下若下载超时，请使用上方 ZIP 链接通过浏览器下载。EXE 使用自签名证书，系统默认不信任该发布者。请确认下载来源和文件校验值，保留系统安全设置。
