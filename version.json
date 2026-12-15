@@ -1,9 +1,9 @@
 {
-  "version": "1.0.16",
-  "notes": "Windows 1.0.16：现场试验按委托单模板、试件类型和检测单位自动显示录入字段；支持识别 Excel 明细表头、缺项补填及长部位双行显示。详见首页 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。Windows EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.16",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.16/TrialLedgerApp-Windows-x64-1.0.16.zip",
-  "sha256": "16728FFBF551F85A3EC1B8FE170D795EB45121E24BF4F450A457D47CBB297C80",
-  "size": 49343768,
+  "version": "1.0.17",
+  "notes": "Windows 1.0.17：数据 → 表单模板管理 → 导入表单，支持多工作表、旧版 Excel、Word 正文表格、WPS 兼容表格、ODS 和 CSV / TSV。可先选表预览，再绑定字段。输出统一为 .xlsx，详见 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.17",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.17/TrialLedgerApp-Windows-x64-1.0.17.zip",
+  "sha256": "25B57D6E88358D29B8A4B188782E91EBF6035835C9ABBE4D4FBF58634C5BEC28",
+  "size": 49393850,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,
