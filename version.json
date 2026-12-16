@@ -1,9 +1,9 @@
 {
-  "version": "1.0.17",
-  "notes": "Windows 1.0.17：数据 → 表单模板管理 → 导入表单，支持多工作表、旧版 Excel、Word 正文表格、WPS 兼容表格、ODS 和 CSV / TSV。可先选表预览，再绑定字段。输出统一为 .xlsx，详见 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.17",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.17/TrialLedgerApp-Windows-x64-1.0.17.zip",
-  "sha256": "25B57D6E88358D29B8A4B188782E91EBF6035835C9ABBE4D4FBF58634C5BEC28",
-  "size": 49393850,
+  "version": "1.0.18",
+  "notes": "Windows 1.0.18：新建检测项可直接绑定委托单，专属字段随试件类型显示。修复旧版 Excel 等兼容格式转换时多余的黑框，旧模板可在「数据 → 表单模板管理 → 更换底表」重选原文件并保留绑定。详见 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.18",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.18/TrialLedgerApp-Windows-x64-1.0.18.zip",
+  "sha256": "D47C3618BE424C91FE59AD67DD576D3AFCCA9BC42B9C57079434AC5A7E3D8ACD",
+  "size": 49474660,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,
