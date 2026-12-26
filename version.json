@@ -1,9 +1,9 @@
 {
-  "version": "1.0.18",
-  "notes": "Windows 1.0.18：新建检测项可直接绑定委托单，专属字段随试件类型显示。修复旧版 Excel 等兼容格式转换时多余的黑框，旧模板可在「数据 → 表单模板管理 → 更换底表」重选原文件并保留绑定。详见 F1 图文说明。\r\n请先备份并退出旧版（含托盘）再解压。EXE 沿用自签名证书，系统默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.18",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.18/TrialLedgerApp-Windows-x64-1.0.18.zip",
-  "sha256": "D47C3618BE424C91FE59AD67DD576D3AFCCA9BC42B9C57079434AC5A7E3D8ACD",
-  "size": 49474660,
+  "version": "1.0.21",
+  "notes": "Windows 1.0.21：本地台账升级为 SQLite，试件和待同步队列一起保存，继续兼容旧备份。改进台账文字拖选、温度导入和跨项目天气请求处理。\r\n请先备份并退出旧版（含托盘），保留完整项目目录。首次打开自动迁移，之后请勿再用旧版编辑同一项目。EXE 沿用自签名证书，Windows 默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.21",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.21/TrialLedgerApp-Windows-x64-1.0.21.zip",
+  "sha256": "FFA7139CD3CDE8AE7AA2009297E0F3F587F14869F3113D625B9ADBA04D0F32A4",
+  "size": 50731224,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,
