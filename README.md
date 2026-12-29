@@ -4,7 +4,7 @@
 
 | 设备 | 正式版下载 | 使用说明 |
 | --- | --- | --- |
-| Windows x64 | [1.0.21 ZIP](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.21/TrialLedgerApp-Windows-x64-1.0.21.zip) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.21) | 先备份台账并退出旧版（包括系统托盘），解压后双击 TrialLedgerApp.exe。首次打开自动迁移至 SQLite，迁移后请勿再用旧版编辑同一项目。 |
+| Windows x64 | [1.0.22 ZIP](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.22/TrialLedgerApp-Windows-x64-1.0.22.zip) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.22) | 先备份台账并退出旧版（包括系统托盘），解压后双击 TrialLedgerApp.exe。1.0.21 无需重新迁移。从 JSON 版迁移至 SQLite 后请勿再用 JSON 旧版编辑同一项目。 |
 | Android 7.1 及以上 | [1.0.14 APK](https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.14/TrialLedgerApp-Android-1.0.14.apk) · [发布说明与校验值](https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.14) | 手机下载安装。已安装此正式版的用户无需重复安装。 |
 
 **Windows：** 可通过「系统设置 → 检查更新」下载新版本。慢速网络下若下载超时，请使用上方 ZIP 链接通过浏览器下载。EXE 使用自签名证书，系统默认不信任该发布者。请确认下载来源和文件校验值，保留系统安全设置。

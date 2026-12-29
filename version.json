@@ -1,9 +1,9 @@
 {
-  "version": "1.0.21",
-  "notes": "Windows 1.0.21：本地台账升级为 SQLite，试件和待同步队列一起保存，继续兼容旧备份。改进台账文字拖选、温度导入和跨项目天气请求处理。\r\n请先备份并退出旧版（含托盘），保留完整项目目录。首次打开自动迁移，之后请勿再用旧版编辑同一项目。EXE 沿用自签名证书，Windows 默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.21",
-  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.21/TrialLedgerApp-Windows-x64-1.0.21.zip",
-  "sha256": "FFA7139CD3CDE8AE7AA2009297E0F3F587F14869F3113D625B9ADBA04D0F32A4",
-  "size": 50731224,
+  "version": "1.0.22",
+  "notes": "Windows 1.0.22：优化试件增量保存、批量操作、列表筛选和分页，跨页保留勾选。保留见证取样送检单、浇筑令、测温记录和一个手动演示模板，原有自定义模板保留。\r\n请先备份，完全退出旧版（含托盘）。1.0.21 无需重新迁移；从 JSON 版迁移后请勿再用 JSON 旧版编辑。EXE 沿用自签名证书，Windows 默认不信任，请核对 SHA-256。Android 保持 1.0.14。\r\n发布页：https://github.com/mp1314/trial-ledger-update/releases/tag/v1.0.22",
+  "downloadUrl": "https://github.com/mp1314/trial-ledger-update/releases/download/v1.0.22/TrialLedgerApp-Windows-x64-1.0.22.zip",
+  "sha256": "FB78363B12FEE0280A295F4BE4F1AA0CAB1EDD17F834BE517D4A61F4D58B57CF",
+  "size": 50726530,
   "android": {
     "version": "1.0.14",
     "versionCode": 8,
